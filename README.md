@@ -1,36 +1,47 @@
 # SQL Server DBA Toolkit
 
-A practical, production-oriented toolkit for SQL Server Database Administration.
+A growing, evidence-oriented reference toolkit for SQL Server database administration.
 
-## Focus
+## Focus Areas
 
-- Server and database health checks
-- Performance troubleshooting
-- DMVs and diagnostic queries
-- Backup and recovery
-- Database maintenance
-- Security and permissions
-- Blocking and deadlock investigation
-- Monitoring and operational runbooks
+- Server and database health checks.
+- Performance troubleshooting and diagnostic DMVs.
+- Blocking and deadlock investigation.
+- Backup, recovery and integrity practices.
+- Index and statistics maintenance guidance.
+- Security, permissions and operational runbooks.
 
-## Structure
+## Current Repository Status
 
-- `monitoring/` — health checks and diagnostics
-- `performance/` — performance troubleshooting
-- `backup-recovery/` — backup and restore practices
-- `maintenance/` — indexes, statistics and integrity
-- `security/` — permissions and security checks
-- `troubleshooting/` — incident investigation
-- `dmvs/` — reusable DMV queries
+The current committed content is an initial documentation scaffold:
 
-## Principles
+- `monitoring/` — health-check and diagnostics planning.
+- `performance/` — performance-troubleshooting planning.
+- `AGENTS.md` — repository-specific agent instructions.
+- `AGENT-EXECUTION-POLICY.md` — permanent execution, safety and approval policy.
 
-Production-safe, evidence-based, documented and reversible changes.
+Other focus areas listed above are roadmap topics, not a claim that executable scripts for every area are already present.
 
-## Disclaimer
+## Engineering Principles
 
-Examples are generic and sanitized. No confidential hospital, patient, credential or production data is included.
+- Production-safe, evidence-based and reversible.
+- Explain permissions, scope, cost and operational impact.
+- Prefer read-only diagnostics before proposing changes.
+- Make destructive or state-changing operations explicit and separately approved.
+- Include expected output, interpretation, limitations and validation steps.
+- Support the stated SQL Server versions and label compatibility assumptions.
 
-## Agent execution policy
+## Security and Privacy
 
-All agents working in this repository must follow [AGENTS.md](AGENTS.md) and the [permanent autonomous execution policy](AGENT-EXECUTION-POLICY.md). Project-specific safety, privacy, and validation requirements remain in force.
+Examples must be generic and sanitized. Never publish confidential hospital, patient, employee, customer, credential, connection-string or production data.
+
+## Agent Execution Policy
+
+All agents working in this repository must follow [AGENTS.md](AGENTS.md) and the [permanent autonomous execution policy](AGENT-EXECUTION-POLICY.md). Project-specific safety, privacy and validation requirements remain in force.
+
+## Planned Work
+
+1. Add versioned, read-only monitoring queries with permission notes.
+2. Add reproducible performance troubleshooting examples.
+3. Document backup/recovery and integrity procedures.
+4. Add security and operational runbooks with explicit risk labels.
